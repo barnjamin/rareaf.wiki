@@ -3,7 +3,7 @@
 1. fork this repository
 2. git clone it down to your machine
 3. `cp init.config.json config.json`
-4. set the fields market with YOUR XXX. 
+4. set the [fields](https://github.com/barnjamin/rareaf/wiki/Configuratioon) market with YOUR XXX. 
 5. in the root dir of the project run `npm install` then `npm run serve`
 6. Open a browser and navigate to http://localhost:8080
 7. Connect a wallet on TestNet with the account in the admin field you set in the config
