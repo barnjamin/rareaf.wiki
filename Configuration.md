@@ -28,7 +28,7 @@
         "tags": [ // These are populated in the admin page, tags tab, copy and paste them into here after you've created them
         ],
         "listing_hash": "", // This is the base64 encoded hash of a blank listing contract, the create processes will set this, just copy it from there 
-        "seed_amt": 5000000, // Number of microalgos to send to the listing address to cover transaction fees and minimum balance for holding assets
+        "seed_amt": 5000000, // Number of microalgos to send to the listing address to cover transaction fees and minimum balance for holding assets, whatever is remaining goes back to the listing creator on close or purchase
         "max_price": 10000000000 // The max allowable price for a listing, just to make sure folks dont set the price to 2^64 and take all the price tokens.
     },
     "contracts":{ 
