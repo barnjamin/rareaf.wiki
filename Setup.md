@@ -4,7 +4,7 @@
 2. git clone it down to your machine
 3. `cp init.config.json config.json`
 4. set the [fields](https://github.com/barnjamin/rareaf/wiki/Configuration) market with YOUR XXX. 
-5. in the root dir of the project run `npm install` then `npm run serve`
+5. in the root dir of the project run `npm install` then `npm run serve` (If you're running in a docker container you may have to update the config.devserver.host field to something like `0.0.0.0` in webpack.config.js)
 6. Open a browser and navigate to http://localhost:8080
 7. Connect a wallet on TestNet with the account in the admin field you set in the config
 8. navigate to the admin page
