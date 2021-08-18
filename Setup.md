@@ -14,6 +14,6 @@
 12. restart the npm server
 13. optionally create tags on the admin page by typing the tag name into the box and hitting enter, this will require you to sign another transaction for each tag. When you're finished, copy the tag array into your config and restart the server
 14. Push your changes back to your repo
-15. Set up static hosting on [Cloudflare](https://github.com/barnjamin/rareaf/wiki/Cloudflare) or [Github](https://pages.github.com/) or [Fleek](https://fleek.co/) pointing to your fork
+15. Set up static hosting on [Cloudflare](https://github.com/barnjamin/rareaf/wiki/Cloudflare) or [Github](https://pages.github.com/) or [Fleek](https://github.com/barnjamin/rareaf/wiki/Fleek) pointing to your fork
 16. Set up your [storage](https://github.com/barnjamin/rareaf/wiki/Storage) account 
 16. Share your new NFT marketplace with creators :)
